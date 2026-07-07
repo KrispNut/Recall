@@ -1,0 +1,62 @@
+name: recall
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.1+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  internet_connection_checker: ^3.0.1
+  app_tracking_transparency: 2.0.7
+  app_version_update: ^6.2.0
+  shared_preferences: ^2.5.5
+  permission_handler: ^12.0.3
+  device_info_plus: ^11.0.0
+  flutter_animate: ^4.5.2
+  flutter_svg: ^2.3.0
+  octo_image: 2.1.0
+  provider: "6.1.5+1"
+  sqflite: ^2.4.2+1
+  lottie: ^3.3.3
+  intl: ^0.20.3
+  dio: ^5.10.0
+  file_picker: ^8.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: 0.14.4
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: false
+  image_path: "assets/icon/logo.png"
+  adaptive_icon_background: "#2b1c43"
+  adaptive_icon_foreground: "assets/icon/logo.png"
+  adaptive_icon_foreground_inset: 20
+
+flutter_native_splash:
+  color: "#2b1c43"
+  color_dark: "#2b1c43"
+  image: "assets/icon/logo.png"
+
+  android_12:
+    color: "#2b1c43"
+    icon_background_color: "#2b1c43"
+
+  android_12_dark:
+    color: "#2b1c43"
+    icon_background_color: "#2b1c43"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/lottie/
+    - assets/svg/
